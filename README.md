@@ -9,5 +9,36 @@ better version of his or herself.
 link: https://inspireur-main-idea--Zillai.replit.app
 
 
+Come to a place of peace where you no longer chase recognition from people.  
+No effort, achievement, or sacrifice can ever fully satisfy that longing.  
+
+Instead, put your trust in GOD.  
+Listen to the Holy Ghost.  
+Stay steadfast in faith and obedience.  
+
+In HIS perfect timing, God Himself will open the right doors, draw the right eyes,  
+and give you the recognition and favor meant specifically for you.  
+
+Rest in this: you don’t have to strive to be seen.  
+You only have to be faithful—  
+and God will make your light shine when the time is right. https://inspireur-main-idea--zillai.replit.app/explore
+
+A Founder’s Note
+
+Have you been feeling tired lately?
+Tired of distractions… tired of noise… tired of content that takes from you but gives nothing back?
+
+I created Inspireur for people who want something different — a digital space filled with words, ideas, and messages that actually uplift you and help you grow 🌟
+
+Not clout. Not empty trends.
+Just content that makes you a better person every time you open the app.
+
+Whether you’re tired or motivated, lost or focused — you belong here 💜
+
+Thank you for trying Inspireur.
+I truly hope you leave a little stronger, calmer, and more inspired each time you visit.
+
+✨ — The Founder
+
 *Inactivated* 
 Made: February 16, 2026.
