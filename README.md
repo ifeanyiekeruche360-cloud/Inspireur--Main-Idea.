@@ -14,3 +14,5 @@ Before posting, consider whether your content will inspire, uplift, or help some
 This platform is designed for personal development and constructive engagement. Features may be updated regularly to improve your experience.
 Welcome to Inspireur — “The Home of Elite inspiration.”
 
+Made with Replit. 
+
