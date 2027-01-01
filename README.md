@@ -41,4 +41,7 @@ I truly hope you leave a little stronger, calmer, and more inspired each time yo
 ✨ — The Founder
 
 *Inactivated* 
+
 Made: February 16, 2026.
+and Made with Replit, By Ekeruche Ifeanyichukwu. 
+
