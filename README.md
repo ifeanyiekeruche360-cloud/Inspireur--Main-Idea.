@@ -5,3 +5,9 @@ Now you may be wandering what makes this app different from every other social m
 
 It's a social media app that rejuvenated with the one main goal of making others a
 better version of his or herself. 
+
+link: https://inspireur-main-idea--Zillai.replit.app
+
+
+*Inactivated* 
+Made: February 16, 2026.
