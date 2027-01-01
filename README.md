@@ -5,3 +5,12 @@ Now you may be wandering what makes this app different from every other social m
 
 It's a social media app that rejuvenated with the one main goal of making others a
 better version of his or herself. 
+
+
+Inspireur — Community Guidelines (On-Screen Version)
+Post only content that is respectful, positive, and beneficial to others.
+Profanity, personal attacks, and the use of this platform to address individuals or settle disputes are not permitted.
+Before posting, consider whether your content will inspire, uplift, or help someone grow. If you are feeling strongly negative, please pause and engage with positive content first.
+This platform is designed for personal development and constructive engagement. Features may be updated regularly to improve your experience.
+Welcome to Inspireur — “The Home of Elite inspiration.”
+
